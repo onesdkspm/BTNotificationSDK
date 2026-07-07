@@ -16,8 +16,8 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "BTNotificationSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/BTNotificationSDK/1.1.7-dev-1475067/BTNotificationSDK.xcframework.zip",
-            checksum: "45e1cf378ba44a3211c253e086a909cace68f66e25398e7f3b26f518de2d5a5b"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/BTNotificationSDK/2.0.2-dev-1480250/BTNotificationSDK.xcframework.zip",
+            checksum: "796f93beb0d4b72557d987c20df0136a9196acabf0eb75a3e338b03ecdd6e92a"
         )
     ]
 )
